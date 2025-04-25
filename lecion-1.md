@@ -1,4 +1,6 @@
 
+
+***
 ![image](https://github.com/user-attachments/assets/a9bc87bd-f8d4-413c-86be-a85bd22dda52)
 
 
@@ -19,3 +21,20 @@ Django es un Framework de alto nivel para el desarrollo de aplicaciones Web en P
 * Sistema de URL: Django cuenta con un sistema de URL que permite mapear URLs a vistas y controladores correspondientes.
 
 * Plantillas: Django proporciona un sistema de plantillas que permite separar la lógica de presentación del código Python.
+
+**Arquitectura de Django**
+
+Django trabaja bajo la arquitectura MVT Modelo-Vista-Plantilla. Esta arquitectura es similar a la reconocida MVC Modelo Vista Controlador.
+
+En la arquitectura MVT contamos claramente con 3 componentes esenciales:
+
+* Model - Modelo: Define la estructura de los datos y proporciona métodos para acceder y manipularlos. En Django, los modelos están diseñados para interactuar con la base de datos mediante el uso del ORM (Object-Relational Mapping).
+
+* View - Vista: En Django, una vista es una función o una clase que recibe una solicitud HTTP y devuelve una respuesta. La vista puede acceder a los datos del modelo, realizar operaciones y preparar los datos para su representación en la plantilla.
+
+* Template - Plantilla: La plantilla define la presentación de los datos y cómo se mostrarán al usuario. Las plantillas pueden acceder a los datos proporcionados por la vista y mostrarlos dinámicamente a través de lenguajes de marcado reconocidos como el HTML.
+***
+
+***
+
+***
