@@ -38,3 +38,4 @@ En la arquitectura MVT contamos claramente con 3 componentes esenciales:
 ***
 
 ***
+URLs: El mapeador URL se usa para redirigir las peticiones HTTP a la vista apropiada basándose en la URL de la petición.
